@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Utama II Gordyn | Gordyn, Vitrase &amp; Blind</title>
+<meta name="description" content="Mempercantik setiap jendela, menghangatkan setiap rumah. Jual, buat, dan pasang gordyn, vitrase, serta blind.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#7a1f3d;--primary-dark:#5b1530;--accent:#c9a24b;--bg-alt:#faf5f0;--text:#2b2b2b;--muted:#6b6b6b;--radius:14px;--shadow:0 8px 24px rgba(0,0,0,.08)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Poppins",Arial,sans-serif;color:var(--text);background:#fff;line-height:1.7}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.25}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1120px,92%);margin:0 auto}
+.center{text-align:center}
+.navbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-family:"Playfair Display",Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--primary)}
+.nav-links{display:flex;align-items:center;gap:24px;font-size:.95rem}
+.nav-links a:hover{color:var(--primary)}
+.nav-toggle,.nav-burger{display:none}
+.btn{display:inline-block;padding:12px 26px;background:var(--primary);color:#fff;border-radius:999px;font-weight:500;border:2px solid var(--primary);transition:.25s}
+.btn:hover{background:var(--primary-dark);border-color:var(--primary-dark);transform:translateY(-2px)}
+.btn-small{padding:8px 20px}
+.btn-outline{background:transparent;color:#fff;border-color:#fff}
+.btn-outline:hover{background:#fff;color:var(--primary);border-color:#fff}
+.btn-light{background:#fff;color:var(--primary);border-color:#fff}
+.btn-light:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.hero{color:#fff;text-align:center;padding:140px 0 120px;background:linear-gradient(135deg,rgba(91,21,48,.94),rgba(122,31,61,.85)),repeating-linear-gradient(90deg,#7a1f3d 0 40px,#6a1a35 40px 80px)}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:.85rem;color:var(--accent);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:16px}
+.hero-sub{font-size:1.15rem;font-weight:300;max-width:620px;margin:0 auto 32px}
+.hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.section{padding:90px 0}
+.section-alt{background:var(--bg-alt)}
+.section-title{font-size:2rem;color:var(--primary);margin-bottom:18px}
+.section-title::after{content:"";display:block;width:60px;height:3px;background:var(--accent);margin-top:12px}
+.section-title.center::after{margin-left:auto;margin-right:auto}
+.section-sub{color:var(--muted)}
+.section h3{margin:18px 0 8px;color:var(--primary-dark)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.grid{display:grid;gap:24px;margin-top:40px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);transition:.25s}
+.card:hover{transform:translateY(-5px)}
+.card h3{margin-top:0}
+.icon{font-size:2.2rem;margin-bottom:10px}
+.card p{color:var(--muted);font-size:.95rem}
+.check-list li{padding-left:28px;position:relative;margin-bottom:12px}
+.check-list li::before{content:"✔";position:absolute;left:0;color:var(--accent)}
+.num{display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:50%;background:var(--primary);color:#fff;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:40px}
+.step{text-align:center;padding:10px}
+.step-num{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:600}
+.step p{color:var(--muted);font-size:.9rem}
+.quote p{font-style:italic;margin-bottom:14px}
+.quote footer{color:var(--primary);font-weight:500}
+.cta{background:var(--primary);color:#fff;padding:70px 0}
+.cta h2{font-size:2rem;margin-bottom:10px}
+.cta p{margin-bottom:24px;font-weight:300}
+.contact-list li{display:flex;flex-direction:column;margin-bottom:18px}
+.contact-list strong{color:var(--primary)}
+.socials{display:flex;gap:16px;margin-top:8px}
+.socials a{color:var(--primary);font-weight:500;text-decoration:underline}
+.map iframe,.map-placeholder{width:100%;height:320px;border:0;border-radius:var(--radius)}
+.map-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--bg-alt);color:var(--muted)}
+.footer{background:#1f1f1f;color:#bbb;padding:24px 0;font-size:.9rem}
+.wa-float{position:fixed;right:20px;bottom:20px;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;font-size:1.6rem;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:60}
+@media(max-width:900px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr}}
+@media(max-width:720px){.nav-burger{display:block;font-size:1.6rem;cursor:pointer}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:16px;box-shadow:0 8px 12px rgba(0,0,0,.08)}.nav-toggle:checked~.nav-links{display:flex}.grid-3,.grid-4,.steps{grid-template-columns:1fr}.section{padding:64px 0}}
+</style>
+</head>
+<body>
+
+<header class="navbar"><div class="container nav-inner">
+  <a href="#beranda" class="brand">Utama II Gordyn</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle">
+  <label for="nav-toggle" class="nav-burger" aria-label="Menu">☰</label>
+  <nav class="nav-links">
+    <a href="#tentang">Tentang</a><a href="#produk">Produk</a><a href="#keunggulan">Keunggulan</a>
+    <a href="#proses">Proses</a><a href="#testimoni">Testimoni</a>
+    <a href="#kontak" class="btn btn-small">Kontak</a>
+  </nav>
+</div></header>
+
+<section id="beranda" class="hero"><div class="container">
+  <p class="eyebrow">Gordyn • Vitrase • Blind</p>
+  <h1>Utama II Gordyn</h1>
+  <p class="hero-sub">Mempercantik setiap jendela, menghangatkan setiap rumah.</p>
+  <div class="hero-actions">
+    <a href="https://wa.me/62 856-9337-7748?text=Halo%20Usaha%20Utama%20II%20Gordyn%2C%20saya%20ingin%20konsultasi%20dan%20minta%20penawaran%20gordyn." target="_blank" rel="noopener" class="btn">Konsultasi via WhatsApp</a>
+    <a href="#produk" class="btn btn-outline">Lihat Produk</a>
+  </div>
+</div></section>
+
+<section id="tentang" class="section"><div class="container two-col">
+  <div>
+    <h2 class="section-title">Tentang Kami</h2>
+    <p>Usaha Utama II Gordyn adalah usaha yang bergerak di bidang penjualan, pembuatan, dan pemasangan gordyn serta berbagai penutup jendela. Kami melayani kebutuhan rumah tinggal, kantor, hotel, toko, dan bangunan komersial lainnya dengan pilihan bahan yang beragam, jahitan rapi, dan pemasangan yang profesional.</p>
+    <h3>Visi</h3><p>Menjadi pilihan utama masyarakat untuk gordyn berkualitas dengan harga yang bersahabat.</p>
+  </div>
+  <div class="card"><h3>Misi</h3><ul class="check-list"><li>Menyediakan bahan gordyn berkualitas dengan banyak pilihan model dan warna.</li><li>Memberikan jahitan rapi dan pemasangan tepat waktu.</li><li>Melayani pelanggan dengan jujur, ramah, dan responsif.</li><li>Memberikan konsultasi dan survei lokasi agar hasil sesuai kebutuhan.</li></ul></div>
+</div></section>
+
+<section id="produk" class="section section-alt"><div class="container">
+  <h2 class="section-title center">Produk &amp; Layanan</h2>
+  <p class="section-sub center">Solusi lengkap penutup jendela untuk hunian dan bisnis Anda.</p>
+  <div class="grid grid-3"><article class="card"><div class="icon">🪟</div><h3>Gordyn Custom</h3><p>Gordyn tirai sesuai ukuran, model, dan selera ruangan Anda: smokering, kupu-kupu, hingga gordyn minimalis.</p></article><article class="card"><div class="icon">🌫️</div><h3>Vitrase</h3><p>Tirai tipis tembus cahaya untuk kesan ruangan yang lembut, terang, dan elegan.</p></article><article class="card"><div class="icon">🎞️</div><h3>Roller Blind</h3><p>Penutup jendela gulung yang praktis, rapi, dan cocok untuk rumah maupun kantor.</p></article><article class="card"><div class="icon">📏</div><h3>Vertical &amp; Horizontal Blind</h3><p>Pilihan blind modern untuk mengatur cahaya dan privasi dengan mudah.</p></article><article class="card"><div class="icon">🧵</div><h3>Aksesoris &amp; Rel</h3><p>Rel gordyn, hook, ring, tali pengikat, dan aksesoris pelengkap lainnya.</p></article><article class="card"><div class="icon">🔧</div><h3>Servis &amp; Pemasangan</h3><p>Pemasangan, penggantian, perbaikan, dan pencucian gordyn oleh tenaga berpengalaman.</p></article></div>
+</div></section>
+
+<section id="keunggulan" class="section"><div class="container">
+  <h2 class="section-title center">Mengapa Memilih Kami</h2>
+  <div class="grid grid-4"><article class="card"><span class="num">1</span><h3>Bahan Berkualitas</h3><p>Koleksi kain pilihan yang awet, nyaman dilihat, dan mudah dirawat.</p></article><article class="card"><span class="num">2</span><h3>Jahitan Rapi</h3><p>Dikerjakan teliti agar jatuhnya gordyn indah dan tahan lama.</p></article><article class="card"><span class="num">3</span><h3>Harga Bersahabat</h3><p>Harga transparan dan dapat disesuaikan dengan anggaran Anda.</p></article><article class="card"><span class="num">4</span><h3>Survei &amp; Konsultasi</h3><p>Bantuan memilih model dan warna serta pengukuran langsung di lokasi.</p></article></div>
+</div></section>
+
+<section id="proses" class="section section-alt"><div class="container">
+  <h2 class="section-title center">Alur Pemesanan</h2>
+  <div class="steps"><div class="step"><div class="step-num">1</div><h3>Konsultasi</h3><p>Ceritakan kebutuhan dan ruangan Anda.</p></div><div class="step"><div class="step-num">2</div><h3>Survei &amp; Ukur</h3><p>Tim kami datang untuk mengukur jendela.</p></div><div class="step"><div class="step-num">3</div><h3>Pilih Bahan</h3><p>Pilih model, warna, dan bahan yang cocok.</p></div><div class="step"><div class="step-num">4</div><h3>Produksi</h3><p>Gordyn dijahit sesuai ukuran pesanan.</p></div><div class="step"><div class="step-num">5</div><h3>Pemasangan</h3><p>Dipasang rapi dan dicek bersama Anda.</p></div></div>
+</div></section>
+
+<section id="testimoni" class="section"><div class="container">
+  <h2 class="section-title center">Kata Pelanggan</h2>
+  <div class="grid grid-3"><blockquote class="card quote"><p>“Jahitaannya rapi, bahan nya berkualitas, pelayanan nya ramah, harga terjangkau, bisa free ukur dan pasang kerumah👍”</p><footer>— Sherly Silvianti</footer></blockquote><blockquote class="card quote"><p>“Ini pas banget sih buat yg lagi urgent banget butuh gordyn tapi mager keluar, Call langsung minta diukurin kerumah bisa banget free lagi+ free pasang juga. Jahitan juga rapiiii. Soal harga juga cocok banget sama kualitas gordynnya 😍 makasiih ya utama 2 gordyn , bakal langganan deh buat beli disini❤️.”</p><footer>— Sri Mulyani</footer></blockquote><blockquote class="card quote"><p>“Beli gorden ditoko ini puas bgt bahannya bagus tebel pokonya kualitas oke bgtt, bisa custom ukuran, beli satu set harga masih terjangkau dan pelayanan baik, pokoknya ga mengecewakan beli disini🥰🥰🥰 .”</p><footer>— Fani Nur Amani</footer></blockquote></div>
+</div></section>
+
+<section class="cta"><div class="container center">
+  <h2>Siap mempercantik jendela Anda?</h2>
+  <p>Hubungi kami untuk konsultasi dan penawaran harga.</p>
+  <a href="https://wa.me/62 856-9337-7748?text=Halo%20Usaha%20Utama%20II%20Gordyn%2C%20saya%20ingin%20konsultasi%20dan%20minta%20penawaran%20gordyn." target="_blank" rel="noopener" class="btn btn-light">Chat WhatsApp Sekarang</a>
+</div></section>
+
+<section id="kontak" class="section"><div class="container two-col">
+  <div>
+    <h2 class="section-title">Hubungi Kami</h2>
+    <ul class="contact-list">
+      <li><strong>Alamat</strong><span>jl.Gg Beringin Rt03 Rw05 kp Kelapa Cikokol Tangerang Kota</span></li>
+      <li><strong>Telepon / WA</strong><span>62 856-9337-7748</span></li>
+      <li><strong>Email</strong><span>utamaIIgordyn@gmail.com</span></li>
+      <li><strong>Jam Buka</strong><span>Senin - Minggu, 08.00 - 17.00</span></li>
+    </ul>
+    <div class="socials"><a href="https://www.instagram.com/teteh_nie09?fqnt=MTZwMXQxOGxjdXV3Ng==" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <div class="map"><iframe src="https://maps.app.goo.gl/sBy6djk4gmowZLqAA" loading="lazy" allowfullscreen title="Lokasi"></iframe></div>
+</div></section>
+
+<footer class="footer"><div class="container center">
+  <p>&copy; Utama II Gordyn. Seluruh hak cipta dilindungi.</p>
+</div></footer>
+
+<a href="https://wa.me/62 856-9337-7748?text=Halo%20Usaha%20Utama%20II%20Gordyn%2C%20saya%20ingin%20konsultasi%20dan%20minta%20penawaran%20gordyn." target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">💬</a>
+
+</body>
+</html>
